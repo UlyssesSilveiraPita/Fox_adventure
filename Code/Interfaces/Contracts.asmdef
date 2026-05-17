@@ -1,0 +1,16 @@
+{
+    "name": "Contracts",
+    "rootNamespace": "",
+    "references": [
+        "GUID:420e999710763c54dabb5ea2aac91570"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
